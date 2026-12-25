@@ -4,7 +4,9 @@
 <p>
   <a href="https://sohamdaga.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="mochi-dark.svg">
+      <source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="mochi-dark.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="mochi-dark-phone.svg">
+      <source media="(max-width: 500px)" srcset="mochi-light-phone.svg">
       <img alt="Soham Daga, founding researcher at supermemory. Mochi, a small round creature, sits beside the words. His mood depends on my recent commits." src="mochi-light.svg" width="830">
     </picture>
   </a>
